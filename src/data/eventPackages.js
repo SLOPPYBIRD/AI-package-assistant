@@ -1,0 +1,66 @@
+export const services = [
+  'Venue decor',
+  'Catering',
+  'Photography',
+  'Entertainment',
+  'Invitation design',
+  'Guest management',
+  'Stage setup',
+  'Return gifts',
+]
+
+export const eventTypes = [
+  'Wedding',
+  'Birthday',
+  'Corporate',
+  'Engagement',
+  'Baby shower',
+  'Housewarming',
+]
+
+export const eventPackages = [
+  {
+    id: 'starter',
+    name: 'Essential Celebration',
+    tagline: 'A neat, budget-friendly setup for intimate occasions.',
+    priceRange: [35000, 75000],
+    idealFor: ['Birthday', 'Housewarming', 'Baby shower'],
+    capacity: [20, 80],
+    services: ['Venue decor', 'Invitation design', 'Return gifts'],
+    highlights: ['Compact decor plan', 'Theme color guidance', 'Basic vendor coordination'],
+    addOns: ['Photography', 'Catering'],
+  },
+  {
+    id: 'classic',
+    name: 'Classic Event Plan',
+    tagline: 'Balanced service coverage for family and social events.',
+    priceRange: [75000, 160000],
+    idealFor: ['Birthday', 'Engagement', 'Baby shower', 'Housewarming'],
+    capacity: [60, 180],
+    services: ['Venue decor', 'Catering', 'Photography', 'Stage setup'],
+    highlights: ['Custom theme styling', 'Food counter coordination', 'Event timeline support'],
+    addOns: ['Entertainment', 'Guest management'],
+  },
+  {
+    id: 'premium',
+    name: 'Premium Signature',
+    tagline: 'A high-impact package for weddings and premium gatherings.',
+    priceRange: [160000, 350000],
+    idealFor: ['Wedding', 'Engagement', 'Corporate'],
+    capacity: [150, 500],
+    services: ['Venue decor', 'Catering', 'Photography', 'Entertainment', 'Stage setup', 'Guest management'],
+    highlights: ['Premium floral styling', 'Dedicated event coordinator', 'Vendor and guest flow planning'],
+    addOns: ['Invitation design', 'Return gifts'],
+  },
+  {
+    id: 'corporate',
+    name: 'Corporate Experience',
+    tagline: 'Professional event execution for meetings, launches, and team events.',
+    priceRange: [120000, 280000],
+    idealFor: ['Corporate'],
+    capacity: [80, 350],
+    services: ['Stage setup', 'Catering', 'Photography', 'Entertainment', 'Guest management'],
+    highlights: ['Branded stage layout', 'Registration support', 'Speaker and agenda coordination'],
+    addOns: ['Invitation design', 'Venue decor'],
+  },
+]
